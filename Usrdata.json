@@ -31,7 +31,7 @@
     },
     {
         "device_id": "lb04519e7105bc04a",
-        "key": "Polair66",
+        "key": "Polair6",
         "expirydate": "31-12-2046",
         "Allowoffline": true
     },
@@ -62,6 +62,12 @@
     {
         "device_id": "0e4b077d00ab0a75",
         "key": "Polair11",
+        "expirydate": "31-12-2046",
+        "Allowoffline": true
+    },
+    {
+        "device_id": "b04519e7105bc04a",
+        "key": "Polair12",
         "expirydate": "31-12-2046",
         "Allowoffline": true
     },
